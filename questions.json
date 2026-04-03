@@ -1,0 +1,119 @@
+{
+  "title": "Growth Mindset Beliefs and Response to Academic Challenges Survey",
+  "answer_scale": [
+    {"label": "Strongly Disagree", "score": 0},
+    {"label": "Disagree", "score": 1},
+    {"label": "Neutral", "score": 2},
+    {"label": "Agree", "score": 3},
+    {"label": "Strongly Agree", "score": 4}
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "text": "I believe my academic abilities can improve when I practice consistently.",
+      "reverse": false
+    },
+    {
+      "id": 2,
+      "text": "When a subject feels difficult, I see it as a chance to develop new skills.",
+      "reverse": false
+    },
+    {
+      "id": 3,
+      "text": "Making mistakes in class helps me understand what I still need to learn.",
+      "reverse": false
+    },
+    {
+      "id": 4,
+      "text": "Receiving a low grade makes me feel that I am simply not capable in that subject.",
+      "reverse": true
+    },
+    {
+      "id": 5,
+      "text": "After doing poorly on an assignment, I usually look for ways to improve next time.",
+      "reverse": false
+    },
+    {
+      "id": 6,
+      "text": "If I fail at something academic, I often feel like giving up instead of trying again.",
+      "reverse": true
+    },
+    {
+      "id": 7,
+      "text": "I stay motivated even when academic tasks take longer than expected.",
+      "reverse": false
+    },
+    {
+      "id": 8,
+      "text": "I prefer easy tasks because difficult academic work makes me doubt myself.",
+      "reverse": true
+    },
+    {
+      "id": 9,
+      "text": "I am willing to put in extra effort when I do not understand a topic immediately.",
+      "reverse": false
+    },
+    {
+      "id": 10,
+      "text": "Constructive feedback from lecturers or classmates helps me grow academically.",
+      "reverse": false
+    },
+    {
+      "id": 11,
+      "text": "Critical comments about my academic work make me feel that I am not smart enough.",
+      "reverse": true
+    },
+    {
+      "id": 12,
+      "text": "I reflect on my academic mistakes to improve future performance.",
+      "reverse": false
+    },
+    {
+      "id": 13,
+      "text": "When I face academic pressure, I believe I can improve through effort and strategy.",
+      "reverse": false
+    },
+    {
+      "id": 14,
+      "text": "I often think that some students succeed only because they are naturally gifted, not because of effort.",
+      "reverse": true
+    },
+    {
+      "id": 15,
+      "text": "Even when academic work is frustrating, I believe persistence can lead to progress.",
+      "reverse": false
+    }
+  ],
+  "result_categories": [
+    {
+      "label": "Strong Fixed Mindset Response",
+      "min_score": 0,
+      "max_score": 12,
+      "description": "The student tends to see ability as unchangeable and may struggle to respond positively to academic setbacks."
+    },
+    {
+      "label": "Mostly Fixed Mindset Tendencies",
+      "min_score": 13,
+      "max_score": 24,
+      "description": "The student shows some openness to learning, but still reacts negatively to challenges in many situations."
+    },
+    {
+      "label": "Balanced / Developing Mindset",
+      "min_score": 25,
+      "max_score": 36,
+      "description": "The student demonstrates a mix of growth-oriented and fixed responses depending on the situation."
+    },
+    {
+      "label": "Growth Mindset Orientation",
+      "min_score": 37,
+      "max_score": 48,
+      "description": "The student generally believes in improvement through effort and responds constructively to academic difficulties."
+    },
+    {
+      "label": "Strong Growth Mindset Response",
+      "min_score": 49,
+      "max_score": 60,
+      "description": "The student strongly believes in learning through effort, values feedback, and shows resilience during academic challenges."
+    }
+  ]
+}
