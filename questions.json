@@ -1,11 +1,26 @@
 {
   "title": "Growth Mindset Beliefs and Response to Academic Challenges Survey",
   "answer_scale": [
-    {"label": "Strongly Disagree", "score": 0},
-    {"label": "Disagree", "score": 1},
-    {"label": "Neutral", "score": 2},
-    {"label": "Agree", "score": 3},
-    {"label": "Strongly Agree", "score": 4}
+    {
+      "label": "Strongly Disagree",
+      "score": 0
+    },
+    {
+      "label": "Disagree",
+      "score": 1
+    },
+    {
+      "label": "Neutral",
+      "score": 2
+    },
+    {
+      "label": "Agree",
+      "score": 3
+    },
+    {
+      "label": "Strongly Agree",
+      "score": 4
+    }
   ],
   "questions": [
     {
@@ -86,34 +101,46 @@
   ],
   "result_categories": [
     {
-      "label": "Strong Fixed Mindset Response",
+      "label": "Very Low Stress",
       "min_score": 0,
-      "max_score": 12,
-      "description": "The student tends to see ability as unchangeable and may struggle to respond positively to academic setbacks."
+      "max_score": 15,
+      "description": "Stable mental state, no help needed."
     },
     {
-      "label": "Mostly Fixed Mindset Tendencies",
-      "min_score": 13,
-      "max_score": 24,
-      "description": "The student shows some openness to learning, but still reacts negatively to challenges in many situations."
+      "label": "Low Stress",
+      "min_score": 16,
+      "max_score": 30,
+      "description": "Mild tension, self-care recommended."
     },
     {
-      "label": "Balanced / Developing Mindset",
-      "min_score": 25,
-      "max_score": 36,
-      "description": "The student demonstrates a mix of growth-oriented and fixed responses depending on the situation."
+      "label": "Moderate Stress",
+      "min_score": 31,
+      "max_score": 45,
+      "description": "Noticeable anxiety, consider stress management."
     },
     {
-      "label": "Growth Mindset Orientation",
-      "min_score": 37,
-      "max_score": 48,
-      "description": "The student generally believes in improvement through effort and responds constructively to academic difficulties."
-    },
-    {
-      "label": "Strong Growth Mindset Response",
-      "min_score": 49,
+      "label": "High Stress",
+      "min_score": 46,
       "max_score": 60,
-      "description": "The student strongly believes in learning through effort, values feedback, and shows resilience during academic challenges."
+      "description": "Elevated anxiety, advisable to seek psychological support."
+    },
+    {
+      "label": "Very High Stress",
+      "min_score": 61,
+      "max_score": 75,
+      "description": "Significant distress, professional help recommended."
+    },
+    {
+      "label": "Severe Stress",
+      "min_score": 76,
+      "max_score": 90,
+      "description": "Urgent psychological intervention needed."
+    },
+    {
+      "label": "Critical State",
+      "min_score": 91,
+      "max_score": 100,
+      "description": "Immediate medical or psychological assistance required."
     }
   ]
 }
