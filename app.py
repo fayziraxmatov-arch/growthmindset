@@ -27,11 +27,10 @@ def load_survey_data(file_path: str) -> dict:
 # VALIDATION FUNCTIONS
 # -----------------------------
 def validate_name(name: str) -> bool:
-    allowed_specials = set([" ", "-", "'"])   # set
+    allowed_specials = set([" ", "-", "'"])
     if len(name.strip()) == 0:
         return False
 
-    # for loop for validation
     for ch in name:
         if not (ch.isalpha() or ch in allowed_specials):
             return False
@@ -45,7 +44,6 @@ def validate_dob(dob: str) -> bool:
         return False
 
 def validate_student_id(student_id: str) -> bool:
-    # while loop for validation idea
     i = 0
     while i < len(student_id):
         if not student_id[i].isdigit():
@@ -80,7 +78,7 @@ def calculate_result(questions: list, answers_dict: dict) -> tuple:
             "final_score_used": final_score
         })
 
-    average_score = total_score / len(questions)   # float
+    average_score = total_score / len(questions)
     return total_score, average_score, answer_details
 
 def interpret_score(score: int, result_categories: list) -> tuple:
@@ -117,13 +115,12 @@ except Exception as e:
     st.error(f"Error loading questions.json: {e}")
     st.stop()
 
-survey_title = survey_data["title"]          # str
-answer_scale = survey_data["answer_scale"]   # list
-questions = survey_data["questions"]         # list
-result_categories = survey_data["result_categories"]  # list
+survey_title = survey_data["title"]
+answer_scale = survey_data["answer_scale"]
+questions = survey_data["questions"]
+result_categories = survey_data["result_categories"]
 
-# tuple example
-score_range_tuple = (0, len(questions) * 4)  # tuple
+score_range_tuple = (0, len(questions) * 4)
 
 st.write(f"**Survey loaded from external file:** questions.json")
 st.write(f"**Possible total score range:** {score_range_tuple[0]} to {score_range_tuple[1]}")
@@ -166,10 +163,8 @@ elif menu_choice == "Start New Questionnaire":
     st.subheader("Survey Questions")
 
     answers_dict = {}
-
     option_labels = [item["label"] for item in answer_scale]
 
-    # range usage
     for i in range(len(questions)):
         q = questions[i]
         choice_label = st.radio(
@@ -178,7 +173,6 @@ elif menu_choice == "Start New Questionnaire":
             key=f"q_{q['id']}"
         )
 
-        # find selected score
         selected_score = None
         for item in answer_scale:
             if item["label"] == choice_label:
@@ -228,7 +222,7 @@ elif menu_choice == "Start New Questionnaire":
 
             st.success("Survey completed successfully.")
             st.subheader("Final Result")
-            st.write(f"**Total Score:** {total_score}")
+            st.write(f"**Total Score:** {total_score} / {len(questions) * 4}")
             st.write(f"**Average Score:** {average_score:.2f}")
             st.write(f"**Category:** {result_label}")
             st.write(f"**Description:** {result_description}")

@@ -101,46 +101,34 @@
   ],
   "result_categories": [
     {
-      "label": "Very Low Stress",
+      "label": "Very Fixed Mindset",
       "min_score": 0,
-      "max_score": 15,
-      "description": "Stable mental state, no help needed."
+      "max_score": 12,
+      "description": "You currently show strong fixed mindset tendencies. You may often believe that academic ability is mostly unchangeable. Try focusing more on effort, learning from mistakes, and using challenges as opportunities to grow."
     },
     {
-      "label": "Low Stress",
-      "min_score": 16,
-      "max_score": 30,
-      "description": "Mild tension, self-care recommended."
+      "label": "Fixed Mindset Tendencies",
+      "min_score": 13,
+      "max_score": 24,
+      "description": "You show some fixed mindset beliefs in academic situations. You may sometimes doubt your ability when work becomes difficult. Building confidence through persistence and reflection can help you improve."
     },
     {
-      "label": "Moderate Stress",
-      "min_score": 31,
-      "max_score": 45,
-      "description": "Noticeable anxiety, consider stress management."
+      "label": "Mixed Mindset",
+      "min_score": 25,
+      "max_score": 36,
+      "description": "You have a mix of fixed and growth mindset beliefs. In some situations you believe in improvement through effort, but in others you may still feel limited by difficulty or failure. With practice, you can strengthen a growth mindset."
     },
     {
-      "label": "High Stress",
-      "min_score": 46,
+      "label": "Developing Growth Mindset",
+      "min_score": 37,
+      "max_score": 48,
+      "description": "You are developing a healthy growth mindset. You generally believe that effort, feedback, and persistence can improve academic performance. Continue using mistakes and challenges as learning opportunities."
+    },
+    {
+      "label": "Strong Growth Mindset",
+      "min_score": 49,
       "max_score": 60,
-      "description": "Elevated anxiety, advisable to seek psychological support."
-    },
-    {
-      "label": "Very High Stress",
-      "min_score": 61,
-      "max_score": 75,
-      "description": "Significant distress, professional help recommended."
-    },
-    {
-      "label": "Severe Stress",
-      "min_score": 76,
-      "max_score": 90,
-      "description": "Urgent psychological intervention needed."
-    },
-    {
-      "label": "Critical State",
-      "min_score": 91,
-      "max_score": 100,
-      "description": "Immediate medical or psychological assistance required."
+      "description": "You demonstrate a strong growth mindset in academic settings. You believe that abilities can improve through effort, strategy, and persistence. You are likely to respond positively to challenges and feedback."
     }
   ]
 }
